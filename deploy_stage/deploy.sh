@@ -41,6 +41,6 @@ fi
 
 # build production build of ui
 if [ $3 == 'ui' ]; then
-    yarn build
+    yarn start
 fi
 checkStatus $?
